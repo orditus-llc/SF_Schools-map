@@ -1,0 +1,132 @@
+{
+ "type": "FeatureCollection",
+ "name": "emergency_destinations",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.742849,
+     43.535474
+    ]
+   },
+   "properties": {
+    "name": "Sanford USD Medical Center",
+    "address": "1305 W 18th St",
+    "category": "trauma",
+    "trauma_level": "Level I adult, Level II pediatric",
+    "pediatric_ed": true,
+    "notes": "Only Level I adult trauma center in SD. Sanford Children's Hospital and SD's only pediatric emergency department are on this campus.",
+    "source": "https://news.sanfordhealth.org/news-release/sanford-usd-medical-center-verified-a-level-i-trauma-center/",
+    "city_objectid": 15,
+    "building_ids": [
+     201683,
+     202176,
+     202177,
+     202683,
+     203167,
+     221450,
+     282714,
+     297526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.714812,
+     43.533941
+    ]
+   },
+   "properties": {
+    "name": "Avera McKennan Hospital & University Health Center",
+    "address": "1325 S Cliff Ave",
+    "category": "trauma",
+    "trauma_level": "Level II adult",
+    "pediatric_ed": false,
+    "notes": "ACS-verified Level II trauma center. ER open 24/7.",
+    "source": "https://www.avera.org/locations/profile/avera-mckennan-emergency-sioux-falls/",
+    "city_objectid": 11,
+    "building_ids": [
+     202217,
+     202705,
+     222362,
+     223120,
+     250161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.780678,
+     43.490973
+    ]
+   },
+   "properties": {
+    "name": "Avera Heart Hospital",
+    "address": "4500 W 69th St",
+    "category": "hospital",
+    "trauma_level": "",
+    "pediatric_ed": false,
+    "notes": "Hospital ER, heart and vascular focus. Listed as 24/7 (one Avera listing shows Thursday closed - confirm).",
+    "source": "https://www.avera.org/locations/profile/avera-heart-hospital-emergency-sioux-falls/",
+    "city_objectid": 19,
+    "building_ids": [
+     252860
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.65331,
+     43.530343
+    ]
+   },
+   "properties": {
+    "name": "Avera Emergency - Dawley Farm",
+    "address": "1600 S Highline Ave",
+    "category": "freestanding",
+    "trauma_level": "",
+    "pediatric_ed": false,
+    "notes": "24/7 freestanding emergency department (east side). Was labelled 'Urgent Care' in the City data.",
+    "source": "https://locations.avera.org/avera-emergency-dawley-farm-sioux-falls",
+    "city_objectid": 43,
+    "building_ids": [
+     265844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.789911,
+     43.526466
+    ]
+   },
+   "properties": {
+    "name": "Avera Emergency - Marion Road",
+    "address": "2100 S Marion Rd",
+    "category": "freestanding",
+    "trauma_level": "",
+    "pediatric_ed": false,
+    "notes": "24/7 freestanding emergency department (west side). Was labelled 'Urgent Care' in the City data.",
+    "source": "https://www.avera.org/locations/profile/avera-emergency-marion-rd-sioux-falls/",
+    "city_objectid": 17,
+    "building_ids": [
+     198453
+    ]
+   }
+  }
+ ]
+}
